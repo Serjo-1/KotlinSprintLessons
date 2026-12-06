@@ -5,7 +5,7 @@ fun main() {
     val discount = price * discountPercent / 100
     val discountPrice = price - discount
     val economy = price - discountPrice
-    println("Скидка : $discountPercent % ")
+    println("Скидка : $discount руб. ")
     println("Цена Скидкой : $discountPrice руб.")
     println("Экономия : $economy руб.")
 
